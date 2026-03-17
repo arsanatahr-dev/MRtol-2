@@ -31,7 +31,7 @@ video {
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 <script>
 const video = document.getElementById('video');
-const src = 'https://toljomo.margaharjaya.co.id/hls/bandarexit/stream.m3u8';
+const src = 'https://toljomo.margaharjaya.co.id/hls/mobarexit/stream.m3u8';
 
 if (Hls.isSupported()) {
   const hls = new Hls({
