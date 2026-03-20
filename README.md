@@ -13,7 +13,7 @@ html, body {
 }
 .video-container {
   width: 100%;
-  max-width: 720px;
+  max-width: 305px;
   aspect-ratio: 16/9;
 }
 video {
